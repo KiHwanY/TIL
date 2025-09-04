@@ -25,6 +25,7 @@
 - [ LG U+ 현행화 프로젝트 후기 ](https://drg2524.tistory.com/191)
 - [ 토지 분양 정보 시스템 프로젝트 후기 ](https://drg2524.tistory.com/197)
 - [ 애플리케이션 성능 모니터링(APM) 시스 프로젝트 후기 ](https://drg2524.tistory.com/214)
+- [ 항로 표지 정보 서비스 운영 시스템 프로젝트 후기 ](https://drg2524.tistory.com/220)
 
 <br>
 
