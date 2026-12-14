@@ -25,6 +25,7 @@
 > Claude Code, LangGraph로 직접 만든 에이전트 구축기
 
 <!-- AI:START -->
+- [ 서버 없이 청첩장 모임 초대장 만들기 (feat. Claude Code + 구글 시트) ](https://drg2524.tistory.com/264)
 - [ Claude Code로 역할 기반 멀티 에이전트 만들기 (feat. 페르소나·룰 설계) ](https://drg2524.tistory.com/263)
 - [ LangGraph 멀티 에이전트로 블로그 글 리뷰어 구축기 (feat. RAG + pgvector) ](https://drg2524.tistory.com/262)
 - [ Claude Code와 Codex로 2일 만에 모바일 청첩장 만들기 ](https://drg2524.tistory.com/260)
